@@ -71,3 +71,4 @@ This project follows the Spec-Kit Plus methodology with specifications in the `s
 ## Contributing
 
 Please follow the specifications in the `specs/` directory when contributing to this project. All features should be defined in specifications before implementation."# physical-ai-humanoid-robotics-book" 
+"# hackathon-1-physical-ai---humanoid-robotics-book" 
