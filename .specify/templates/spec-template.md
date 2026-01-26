@@ -80,12 +80,21 @@
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
   Fill them out with the right functional requirements.
+  Ensure all requirements align with the project constitution:
+  - Spec-first, no speculative implementation
+  - Technical accuracy, no hallucinated APIs
+  - Clear, beginner-friendly explanations
+  - Modular, reproducible, production-grade code
+  - Written in Markdown/MDX using Docusaurus
+  - Original content only; no plagiarism
+  - AI & Spec Standards
+  - RAG Chatbot Standards
 -->
 
 ### Functional Requirements
 
 - **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
+- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
@@ -99,6 +108,17 @@
 
 - **[Entity 1]**: [What it represents, key attributes without implementation]
 - **[Entity 2]**: [What it represents, relationships to other entities]
+
+### Constitution Compliance
+
+- **Spec-first, no speculative implementation**: [Confirm that all features are defined via Spec-Kit Plus specs before implementation]
+- **Technical accuracy, no hallucinated APIs**: [Confirm that all technical content is accurate and based on real implementations]
+- **Clear, beginner-friendly explanations**: [Confirm that content is written with clarity and accessibility in mind]
+- **Modular, reproducible, production-grade code**: [Confirm that all code examples are modular and suitable for production use]
+- **Written in Markdown/MDX using Docusaurus**: [Confirm that all book content is authored in Markdown or MDX format using Docusaurus]
+- **Original content only; no plagiarism**: [Confirm that all content is original work]
+- **AI & Spec Standards**: [Confirm that Claude Code follows specs exactly with purpose, I/O, constraints, and acceptance criteria]
+- **RAG Chatbot Standards**: [Confirm semantic search + selected-text–only answering, refusal when context is insufficient, no hardcoded secrets, documented environment variables]
 
 ## Success Criteria *(mandatory)*
 

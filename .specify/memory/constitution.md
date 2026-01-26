@@ -1,55 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and sections are new
+Removed sections: N/A
+Templates requiring updates: ⚠ pending - .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+
+# AI-Spec–Driven Technical Book with Embedded RAG Chatbot Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-first, no speculative implementation
+All features must be defined via Spec-Kit Plus specs before any implementation begins. No code should be written without a corresponding specification that clearly defines purpose, inputs, outputs, constraints, and acceptance criteria.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Technical accuracy, no hallucinated APIs
+All technical content, code examples, and API references must be accurate and based on real implementations. No fabricated or hypothetical APIs should be presented as real.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Clear, beginner-friendly explanations
+All content must be written with clarity and accessibility in mind, ensuring beginners can understand complex concepts. Use analogies, examples, and step-by-step explanations where appropriate.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Modular, reproducible, production-grade code
+All code examples must be modular, well-structured, and suitable for production use. Code should be reproducible in different environments and follow best practices.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Written in Markdown/MDX using Docusaurus
+All book content must be authored in Markdown or MDX format using the Docusaurus framework. This ensures consistency and proper integration with the documentation system.
 
-### [PRINCIPLE_6_NAME]
+### Original content only; no plagiarism
+All content, code, and examples must be original work. No copyrighted material should be reproduced without proper attribution or permission.
 
+## AI & Spec Standards
 
-[PRINCIPLE__DESCRIPTION]
+Claude Code follows specs exactly. Each spec includes purpose, I/O, constraints, acceptance criteria. OpenAI Agents / ChatKit SDKs for RAG chatbot. FastAPI backend. Qdrant Cloud (Free Tier) for vectors. Neon Serverless Postgres for metadata.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## RAG Chatbot Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Semantic search + selected-text–only answering. Refuse answers when context is insufficient. No hardcoded secrets. Documented environment variables.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All features defined via Spec-Kit Plus specs. GitHub Pages deployment. Free-tier friendly architecture. Book builds and deploys correctly. RAG chatbot answers accurately from content only. Selected-text mode works correctly. Specs fully implemented and reproducible.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-04 | **Last Amended**: 2026-01-04
